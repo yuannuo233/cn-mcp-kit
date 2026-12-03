@@ -1,0 +1,12 @@
+node_modules/
+*.log
+.DS_Store
+Thumbs.db
+
+# 验证 learning/ 时产生的临时目录和 npm pack 残留
+.tmp/
+*.tgz
+
+# 学习版（带中文注释），只自己用，不上传 GitHub。
+# 如果想公开它，删掉下面这一行即可。
+learning/

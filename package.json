@@ -1,0 +1,37 @@
+{
+  "name": "cn-mcp-kit",
+  "version": "1.1.0",
+  "description": "MCP server with Chinese utilities: RMB uppercase, Chinese numerals, pinyin, lunar calendar, real current time, ID card validation, text statistics",
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "chinese",
+    "pinyin",
+    "lunar",
+    "time",
+    "ai-tools"
+  ],
+  "type": "module",
+  "main": "src/index.js",
+  "bin": {
+    "cn-mcp-kit": "src/index.js"
+  },
+  "files": [
+    "src"
+  ],
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test \"tests/*.test.js\""
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "zod": "^3.23.0",
+    "pinyin-pro": "^3.25.0",
+    "lunar-javascript": "^1.6.0",
+    "opencc-js": "^1.0.5"
+  },
+  "license": "MIT"
+}
